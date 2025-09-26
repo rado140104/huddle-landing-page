@@ -1,0 +1,91 @@
+:root {
+  /* Primary colors */
+  --color-primary-purple-700: hsl(257, 40%, 49%);
+  --color-primary-magenta-400: hsl(300, 69%, 71%);
+
+ --font-body: 'Open Sans', sans-serif;
+  --font-weight-body: 400;
+  --font-heading: 'Poppins', sans-serif;
+      --font-weight-heading-regular: 400;
+      --font-weight-heading-semibold: 600;
+    }
+body {
+  max-width: 375px;
+  margin: 0 auto;
+  
+}
+.main {
+  background-color: var(--color-primary-purple-700);
+  background-image: url('images/bg-mobile.svg');   /* obrázek pokryje celou plochu */
+  background-position: center;  /* vycentrování obrázku */
+  background-repeat: no-repeat; /* zabrání opakování obrázku */
+  background-position: center;
+  background-size: cover;
+  padding: 10px;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.logo-image {
+  padding: 10px;
+  max-width: 100px;
+}
+.illustration {
+  padding: 10px;
+  max-width: 250px;
+}
+h1 {
+font-family: var(--font-heading);
+font-size: 30px;
+max-width: 90%;
+ text-align: center;
+}
+h1,
+p {
+  color: white;
+}
+p {
+  font-size: 20px;
+  font-family: var(--font-body);
+  width: 280px;
+  max-width: 90%;
+}
+.register-button {
+  background-color: white;
+  border-width: 3px;
+  border-color: white;
+  border-radius: 20px;
+  padding: 15px;
+  min-width: 200px;
+  cursor: pointer;
+
+}
+.register-button:active {
+  transform: scale(0.95);           /* tlačítko se mírně zmenší */
+  background-color: var(--color-primary-purple-700); /* změna barvy při kliknutí */
+}
+
+@media (min-width:768px) {
+
+
+body {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+}}
+
+.main {
+  display: flex;
+  flex-direction: row;   /* text a obrázky vedle sebe */
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background-color: var(--color-primary-purple-700);
+  background-image: url('images/bg-desktop.svg'); /* můžeš mít jiný obrázek pro desktop */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
